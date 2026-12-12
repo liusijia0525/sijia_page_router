@@ -1,0 +1,47 @@
+PODS:
+  - Alamofire (5.11.2)
+  - FlutterMacOS (1.0.0)
+  - sijia_base_kit (0.0.1):
+    - FlutterMacOS
+  - sijia_invoke (0.0.1):
+    - FlutterMacOS
+    - sijia_base_kit
+  - sijia_page_router (0.0.1):
+    - FlutterMacOS
+    - sijia_base_kit
+  - SSZipArchive (2.4.3)
+
+DEPENDENCIES:
+  - Alamofire (= 5.11.2)
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - sijia_base_kit (from `Flutter/ephemeral/.symlinks/plugins/sijia_base_kit/macos`)
+  - sijia_invoke (from `Flutter/ephemeral/.symlinks/plugins/sijia_invoke/macos`)
+  - sijia_page_router (from `Flutter/ephemeral/.symlinks/plugins/sijia_page_router/macos`)
+  - SSZipArchive (= 2.4.3)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - SSZipArchive
+
+EXTERNAL SOURCES:
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  sijia_base_kit:
+    :path: Flutter/ephemeral/.symlinks/plugins/sijia_base_kit/macos
+  sijia_invoke:
+    :path: Flutter/ephemeral/.symlinks/plugins/sijia_invoke/macos
+  sijia_page_router:
+    :path: Flutter/ephemeral/.symlinks/plugins/sijia_page_router/macos
+
+SPEC CHECKSUMS:
+  Alamofire: 400275dd1c6d87d95a041861d2a59da4b520a203
+  FlutterMacOS: d0db08ddef1a9af05a5ec4b724367152bb0500b1
+  sijia_base_kit: 0448f80f774054f6d965bc173ab4eb05c6327fa1
+  sijia_invoke: 8c98867cf614d9ab897a06ddd55e712c1c124dc4
+  sijia_page_router: 080183cbe913c318bf4d811fb45041c0fbf2fdef
+  SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
+
+PODFILE CHECKSUM: 2b79ed44162ce34276716847455c59e4c458c2a2
+
+COCOAPODS: 1.16.2

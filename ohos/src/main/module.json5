@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "sijia_page_router",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ]
+  }
+}

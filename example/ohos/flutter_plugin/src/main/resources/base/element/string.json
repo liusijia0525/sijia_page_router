@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "Flutter_pluginAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "Flutter_pluginAbility_label",
+      "value": "label"
+    }
+  ]
+}

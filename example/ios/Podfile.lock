@@ -1,0 +1,55 @@
+PODS:
+  - Alamofire (5.11.2)
+  - Flutter (1.0.0)
+  - KeychainAccess (4.2.2)
+  - MJRefresh (3.7.9)
+  - sijia_base_kit (0.0.1):
+    - Flutter
+  - sijia_invoke (0.0.1):
+    - Flutter
+    - sijia_base_kit
+  - sijia_page_router (0.0.1):
+    - Flutter
+    - sijia_base_kit
+  - SSZipArchive (2.4.3)
+
+DEPENDENCIES:
+  - Alamofire
+  - Flutter (from `Flutter`)
+  - KeychainAccess
+  - MJRefresh (= 3.7.9)
+  - sijia_base_kit (from `.symlinks/plugins/sijia_base_kit/ios`)
+  - sijia_invoke (from `.symlinks/plugins/sijia_invoke/ios`)
+  - sijia_page_router (from `.symlinks/plugins/sijia_page_router/ios`)
+  - SSZipArchive (= 2.4.3)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - KeychainAccess
+    - MJRefresh
+    - SSZipArchive
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  sijia_base_kit:
+    :path: ".symlinks/plugins/sijia_base_kit/ios"
+  sijia_invoke:
+    :path: ".symlinks/plugins/sijia_invoke/ios"
+  sijia_page_router:
+    :path: ".symlinks/plugins/sijia_page_router/ios"
+
+SPEC CHECKSUMS:
+  Alamofire: 400275dd1c6d87d95a041861d2a59da4b520a203
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  KeychainAccess: c0c4f7f38f6fc7bbe58f5702e25f7bd2f65abf51
+  MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
+  sijia_base_kit: 52e2d6c5b9303d220d1d7c0263410fa8666a070b
+  sijia_invoke: ee4b373ae1ec1b63444559e786561fb7dfcc8c88
+  sijia_page_router: 1b6da66748a8e87aa440c8308a413799b0f3ee39
+  SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
+
+PODFILE CHECKSUM: 4232319f4481aef34a49e8014cb31075a3620e66
+
+COCOAPODS: 1.16.2
