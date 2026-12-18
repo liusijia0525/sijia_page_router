@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/IndexPage",
+    "pages/TestFlutterPage",
+    "pages/FlutterEntryPage",
+    "pages/NativeTest01",
+    "pages/NativeTest02",
+    "pages/RouteTestNativePage",
+    "pages/WebPage"
+  ]
+}

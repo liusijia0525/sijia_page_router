@@ -1,0 +1,22 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "sijia_page_router_example",
+  "version": "1.0.0",
+  "description": "Example app for sijia_page_router.",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har"
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  },
+  "overrides": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "@ohos/flutter_module": "file:./entry",
+    "sijia_base_kit": "file:./har/sijia_base_kit.har",
+    "sijia_page_router": "file:./har/sijia_page_router.har",
+    "sijia_invoke": "file:./har/sijia_invoke.har"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "sijia_page_router",
+  "version": "1.0.0",
+  "description": "Page router for Flutter and native pages.",
+  "main": "index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "sijia_base_kit": "file:../har/sijia_base_kit.har"
+  }
+}

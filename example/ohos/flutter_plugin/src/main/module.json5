@@ -1,0 +1,26 @@
+{
+  "module": {
+    "name": "flutter_plugin",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "Flutter_pluginAbility",
+    "deviceTypes": [
+      "phone"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "Flutter_pluginAbility",
+        "srcEntry": "./ets/flutterpluginability/FlutterPluginAbility.ets",
+        "description": "$string:Flutter_pluginAbility_desc",
+        "icon": "$media:layered_image",
+        "label": "$string:Flutter_pluginAbility_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      }
+    ]
+  }
+}
