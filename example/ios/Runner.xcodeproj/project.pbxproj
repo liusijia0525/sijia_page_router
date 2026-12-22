@@ -7,10 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B8F470125374467BA13F02B0 /* SJPlatformInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F470125374467BA13F02F0 /* SJPlatformInfo.swift */; };
-		B8F470125374467BA13F02B1 /* SJDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F470125374467BA13F02F1 /* SJDeviceInfo.swift */; };
-		B8F470125374467BA13F02B2 /* SJDeviceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F470125374467BA13F02F2 /* SJDeviceModel.swift */; };
-		B73E68C17B674B55903BB560 /* JJPageTypeBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73E68C17B674B55903BB561 /* JJPageTypeBadge.swift */; };
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
 		3330DE2D30C037EB007D4EDE /* JJFlutterEngineManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3330DE2B30C037EB007D4EDE /* JJFlutterEngineManager.swift */; };
 		3330DE3130C03873007D4EDE /* RouteTestChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3330DE2E30C03873007D4EDE /* RouteTestChannel.swift */; };
@@ -40,6 +36,10 @@
 		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		B73E68C17B674B55903BB560 /* JJPageTypeBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73E68C17B674B55903BB561 /* JJPageTypeBadge.swift */; };
+		B8F470125374467BA13F02B0 /* SJPlatformInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F470125374467BA13F02F0 /* SJPlatformInfo.swift */; };
+		B8F470125374467BA13F02B1 /* SJDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F470125374467BA13F02F1 /* SJDeviceInfo.swift */; };
+		B8F470125374467BA13F02B2 /* SJDeviceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F470125374467BA13F02F2 /* SJDeviceModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -56,10 +56,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		B8F470125374467BA13F02F0 /* SJPlatformInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SJPlatformInfo.swift; path = PlatformInfo/SJPlatformInfo.swift; sourceTree = "<group>"; };
-		B8F470125374467BA13F02F1 /* SJDeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SJDeviceInfo.swift; path = DeviceInfo/SJDeviceInfo.swift; sourceTree = "<group>"; };
-		B8F470125374467BA13F02F2 /* SJDeviceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SJDeviceModel.swift; path = DeviceInfo/SJDeviceModel.swift; sourceTree = "<group>"; };
-		B73E68C17B674B55903BB561 /* JJPageTypeBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JJPageTypeBadge.swift; sourceTree = "<group>"; };
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
 		1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
 		3330DE2B30C037EB007D4EDE /* JJFlutterEngineManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JJFlutterEngineManager.swift; sourceTree = "<group>"; };
@@ -99,6 +95,10 @@
 		97C146FD1CF9000F007C117D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		97C147001CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B73E68C17B674B55903BB561 /* JJPageTypeBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JJPageTypeBadge.swift; sourceTree = "<group>"; };
+		B8F470125374467BA13F02F0 /* SJPlatformInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SJPlatformInfo.swift; path = PlatformInfo/SJPlatformInfo.swift; sourceTree = "<group>"; };
+		B8F470125374467BA13F02F1 /* SJDeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SJDeviceInfo.swift; path = DeviceInfo/SJDeviceInfo.swift; sourceTree = "<group>"; };
+		B8F470125374467BA13F02F2 /* SJDeviceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SJDeviceModel.swift; path = DeviceInfo/SJDeviceModel.swift; sourceTree = "<group>"; };
 		DE448A15A39DF6CA0B5F0EE1 /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -189,21 +189,12 @@
 		33C52F8D30BC971E0045CA83 /* PageRouter */ = {
 			isa = PBXGroup;
 			children = (
+				33C52F9430BCA1F30045CA83 /* ViewController */,
 				33C52F8A30BC971E0045CA83 /* Interceptor */,
 				33C52F8B30BC971E0045CA83 /* JJPageFactory.swift */,
 				33C52F8C30BC971E0045CA83 /* JJPageRouter.swift */,
 			);
 			path = PageRouter;
-			sourceTree = "<group>";
-		};
-		B8F470125374467BA13F02A0 /* Base */ = {
-			isa = PBXGroup;
-			children = (
-				B8F470125374467BA13F02F0 /* SJPlatformInfo.swift */,
-				B8F470125374467BA13F02F1 /* SJDeviceInfo.swift */,
-				B8F470125374467BA13F02F2 /* SJDeviceModel.swift */,
-			);
-			path = Base;
 			sourceTree = "<group>";
 		};
 		33C52F8E30BC971E0045CA83 /* src */ = {
@@ -213,7 +204,6 @@
 				3379DDCB30C13F60007F76F0 /* Utils */,
 				3330DE2C30C037EB007D4EDE /* Flutter */,
 				33C52FA130BCA23E0045CA83 /* WebView */,
-				33C52F9430BCA1F30045CA83 /* ViewController */,
 				33C52F8D30BC971E0045CA83 /* PageRouter */,
 				3330DE3030C03873007D4EDE /* PageRouteTest */,
 			);
@@ -316,6 +306,16 @@
 			path = Runner;
 			sourceTree = "<group>";
 		};
+		B8F470125374467BA13F02A0 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				B8F470125374467BA13F02F0 /* SJPlatformInfo.swift */,
+				B8F470125374467BA13F02F1 /* SJDeviceInfo.swift */,
+				B8F470125374467BA13F02F2 /* SJDeviceModel.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -412,9 +412,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
