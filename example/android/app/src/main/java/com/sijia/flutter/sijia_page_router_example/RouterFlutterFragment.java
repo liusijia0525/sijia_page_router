@@ -6,7 +6,7 @@ import androidx.annotation.NonNull;
 
 import com.sijia.flutter.sijia_page_router.page_route.SJPageRouteRequest;
 import com.sijia.flutter.sijia_page_router_example.flutter.FlutterEngineManager;
-import com.sijia.flutter.sijia_page_router_example.page.MyFlutterFragment;
+import com.sijia.flutter.sijia_page_router_example.router.page.MyFlutterFragment;
 
 import java.util.UUID;
 

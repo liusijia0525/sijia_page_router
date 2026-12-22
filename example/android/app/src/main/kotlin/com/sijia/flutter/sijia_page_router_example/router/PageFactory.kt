@@ -5,10 +5,10 @@ import com.sijia.flutter.sijia_page_router.page_route.SJPageRouteRequest
 import com.sijia.flutter.sijia_page_router_example.RouterFragmentActivity
 import com.sijia.flutter.sijia_page_router_example.RouterNativeActivity
 import com.sijia.flutter.sijia_page_router_example.RouterNativeFragmentActivity
-import com.sijia.flutter.sijia_page_router_example.page.MyFlutterActivity
-import com.sijia.flutter.sijia_page_router_example.page.MyFlutterFragmentActivity
-import com.sijia.flutter.sijia_page_router_example.page.MyTransparentFlutterActivity
-import com.sijia.flutter.sijia_page_router_example.page.MyTransparentFlutterFragmentActivity
+import com.sijia.flutter.sijia_page_router_example.router.page.MyFlutterActivity
+import com.sijia.flutter.sijia_page_router_example.router.page.MyFlutterFragmentActivity
+import com.sijia.flutter.sijia_page_router_example.router.page.MyTransparentFlutterActivity
+import com.sijia.flutter.sijia_page_router_example.router.page.MyTransparentFlutterFragmentActivity
 import com.sijia.flutter.sijia_page_router_example.webview.CustomWebViewActivity
 
 internal object PageFactory {

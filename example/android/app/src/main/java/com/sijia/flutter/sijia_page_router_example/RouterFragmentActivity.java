@@ -4,7 +4,7 @@ import android.os.Bundle;
 
 import androidx.fragment.app.Fragment;
 
-import com.sijia.flutter.sijia_page_router_example.page.MyFlutterFragmentActivity;
+import com.sijia.flutter.sijia_page_router_example.router.page.MyFlutterFragmentActivity;
 
 import io.flutter.embedding.android.FlutterFragment;
 import io.flutter.embedding.android.RenderMode;

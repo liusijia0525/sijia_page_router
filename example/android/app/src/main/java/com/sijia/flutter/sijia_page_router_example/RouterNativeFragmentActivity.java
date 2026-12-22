@@ -3,7 +3,7 @@ package com.sijia.flutter.sijia_page_router_example;
 import android.os.Bundle;
 import android.widget.FrameLayout;
 
-import com.sijia.flutter.sijia_page_router_example.page.MyNativeFragmentActivity;
+import com.sijia.flutter.sijia_page_router_example.router.page.MyNativeFragmentActivity;
 
 public final class RouterNativeFragmentActivity extends MyNativeFragmentActivity {
     private static final int CONTAINER_ID = 0x00A71F01;

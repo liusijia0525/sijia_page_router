@@ -4,7 +4,7 @@ import android.content.Intent
 import android.os.Bundle
 import com.sijia.flutter.sijia_page_router.SJFlutterEngineManager
 import com.sijia.flutter.sijia_page_router.page_route.SJPageRouteRequest
-import com.sijia.flutter.sijia_page_router_example.page.MyFlutterActivity
+import com.sijia.flutter.sijia_page_router_example.router.page.MyFlutterActivity
 
 class MyMainActivity : MyFlutterActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

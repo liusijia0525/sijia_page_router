@@ -2,7 +2,7 @@ package com.sijia.flutter.sijia_page_router_example;
 
 import android.os.Bundle;
 
-import com.sijia.flutter.sijia_page_router_example.page.MyNativeActivity;
+import com.sijia.flutter.sijia_page_router_example.router.page.MyNativeActivity;
 
 public final class RouterNativeActivity extends MyNativeActivity {
     private final RouteTestNativePageActions testActions = new RouteTestNativePageActions();

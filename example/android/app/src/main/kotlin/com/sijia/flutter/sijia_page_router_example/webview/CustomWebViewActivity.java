@@ -9,7 +9,7 @@ import android.widget.LinearLayout;
 import android.widget.Toolbar;
 
 import com.sijia.flutter.sijia_page_router.page_route.SJPageRouteRequest;
-import com.sijia.flutter.sijia_page_router_example.page.MyNativeActivity;
+import com.sijia.flutter.sijia_page_router_example.router.page.MyNativeActivity;
 import com.sijia.flutter.sijia_page_router_example.router.interceptor.WebWhiteList;
 
 public class CustomWebViewActivity extends MyNativeActivity {

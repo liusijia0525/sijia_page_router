@@ -24,7 +24,7 @@ import com.sijia.flutter.sijia_page_router.page.SJFlutterActivity;
 import com.sijia.flutter.sijia_page_router.page.SJFlutterFragment;
 import com.sijia.flutter.sijia_page_router.page.SJFlutterNavigator;
 import com.sijia.flutter.sijia_page_router.page.SJBaseFlutterPage;
-import com.sijia.flutter.sijia_page_router_example.page.MyFlutterFragmentActivity;
+import com.sijia.flutter.sijia_page_router_example.router.page.MyFlutterFragmentActivity;
 import com.sijia.flutter.sijia_page_router_example.router.PageRouter;
 import com.sijia.flutter.sijia_page_router.page.SJBasePage;
 import com.sijia.flutter.sijia_page_router.page_route.SJPageRouteRequest;

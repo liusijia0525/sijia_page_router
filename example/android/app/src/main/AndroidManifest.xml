@@ -32,14 +32,14 @@
             android:theme="@style/NormalTheme" />
         <activity android:name=".RouterNativeFragmentActivity" android:exported="false"
             android:theme="@style/NormalTheme" />
-        <activity android:name=".page.MyFlutterActivity" android:exported="false"
+        <activity android:name=".router.page.MyFlutterActivity" android:exported="false"
             android:theme="@style/NormalTheme" android:hardwareAccelerated="true"
             android:windowSoftInputMode="adjustResize" />
-        <activity android:name=".page.MyFlutterFragmentActivity" android:exported="false"
+        <activity android:name=".router.page.MyFlutterFragmentActivity" android:exported="false"
             android:theme="@style/NormalTheme" />
-        <activity android:name=".page.MyTransparentFlutterActivity" android:exported="false"
+        <activity android:name=".router.page.MyTransparentFlutterActivity" android:exported="false"
             android:theme="@style/TransparentRouteTheme" />
-        <activity android:name=".page.MyTransparentFlutterFragmentActivity" android:exported="false"
+        <activity android:name=".router.page.MyTransparentFlutterFragmentActivity" android:exported="false"
             android:theme="@style/TransparentRouteTheme" />
         <activity android:name=".webview.CustomWebViewActivity" android:exported="false"
             android:theme="@style/NormalTheme" />
