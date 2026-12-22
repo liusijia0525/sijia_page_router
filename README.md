@@ -36,6 +36,6 @@ HarmonyOS 的调试签名由 DevEco Studio 保存在本机。不要提交 `signi
 
 ## 许可证
 
-Apache License 2.0，见 [LICENSE](LICENSE)。
+本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
 
-HarmonyOS 工程中的部分模板文件来自 Hunan OpenValley Digital Industry Development Co., Ltd.，同样使用 Apache-2.0，文件头保留了原有声明。详见 [NOTICE](NOTICE)。
+HarmonyOS 工程中来自 Hunan OpenValley Digital Industry Development Co., Ltd. 的模板文件仍适用 [Apache-2.0](third_party_licenses/Apache-2.0.txt)。详见 [NOTICE](NOTICE)。

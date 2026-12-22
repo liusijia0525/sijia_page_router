@@ -5,7 +5,7 @@
   "description": "Example app for sijia_page_router.",
   "main": "",
   "author": "",
-  "license": "Apache-2.0",
+  "license": "LicenseRef-MITNC-1.0",
   "dependencies": {
     "@ohos/flutter_ohos": "file:./har/flutter.har"
   },
